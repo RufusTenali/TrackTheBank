@@ -1,0 +1,9 @@
+"""Color palette for TrackTheBank."""
+
+PRIMARY = "#2E3A59"
+SECONDARY = "#5A6BA8"
+ACCENT = "#F4A261"
+BACKGROUND = "#F2F4F8"
+TEXT = "#202840"
+CARD = "#FFFFFF"
+BORDER = "#D9E2EF"
